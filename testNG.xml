@@ -4,7 +4,8 @@
 <suite name="Practice Software Testing Suite" verbose="1">
     <test name="Sign In Tests">
         <classes>
-            <class name="TestCases.LoginTest"/>
+<!--            <class name="TestCases.SignUpTest"/>-->
+            <class name="TestCases.SignUpTest1"/>
         </classes>
     </test>
 </suite>
